@@ -13,11 +13,6 @@ allow = [
     "Zlib",
 ]
 
-[advisories]
-ignore = [
-    { id = "RUSTSEC-2024-0436", reason = "paste is unmaintained but only used at compile time, and it comes in through ratatui 0.29" },
-]
-
 [bans]
 # Two versions of the same crate are common in a tree like this; warn, do not fail.
 multiple-versions = "warn"
